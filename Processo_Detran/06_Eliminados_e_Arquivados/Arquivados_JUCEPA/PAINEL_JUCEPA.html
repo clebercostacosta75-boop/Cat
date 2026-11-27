@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel JUCEPA – CAT</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1b1f24; --mut:#5b6672; --line:#dde2e8; --acc:#0b6b3a; --warn:#8a5a00; --warnbg:#fff5dd; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14181d; --card:#1c2128; --ink:#e8ecf0; --mut:#9aa6b2; --line:#2e3742; --acc:#3fb878; --warn:#f0c15c; --warnbg:#2a2412; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:16px; }
+  h1 { font-size:20px; margin:4px 0 2px; }
+  p.sub { color:var(--mut); margin:0 0 14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; margin:0 0 12px; }
+  h2 { font-size:15px; margin:0 0 8px; }
+  .warn { background:var(--warnbg); color:var(--warn); border-color:var(--warn); }
+  a.btn { display:inline-block; margin:4px 8px 4px 0; padding:9px 14px; border-radius:8px; background:var(--acc); color:#fff; text-decoration:none; font-weight:600; }
+  a.btn.alt { background:transparent; color:var(--acc); border:1px solid var(--acc); }
+  .row { display:grid; grid-template-columns:150px 1fr; gap:6px 10px; align-items:center; margin:6px 0; }
+  .row label { color:var(--mut); font-size:13px; }
+  input[type=text] { width:100%; padding:8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--ink); font:inherit; }
+  ol { margin:6px 0 0 18px; padding:0; } li { margin:4px 0; }
+  .tag { font-size:12px; color:var(--mut); }
+  @media (max-width:520px){ .row { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Painel JUCEPA – CAT</h1>
+  <p class="sub">Alteração contratual: inclusão do CNAE 8599-6/01. Clique no campo para selecionar e copiar (Ctrl+C).</p>
+
+  <div class="card warn">
+    <strong>Atenção:</strong> este painel não é o portal. Ele só guarda os links e os dados. O login e a assinatura são feitos por você no portal oficial. Nunca envie senha ou código para ninguém.
+  </div>
+
+  <div class="card">
+    <h2>1. Abrir o portal (nova aba)</h2>
+    <a class="btn" href="https://jucepa.pa.gov.br" target="_blank" rel="noopener">Site da JUCEPA</a>
+    <a class="btn alt" href="https://regin.jucepa.pa.gov.br" target="_blank" rel="noopener">REGIN (login)</a>
+    <a class="btn alt" href="https://www.gov.br/empresas-e-negocios" target="_blank" rel="noopener">gov.br Empresas</a>
+    <p class="tag">O REGIN é restrito a quem tem cadastro (contador ou instituição). Confirme com o contador por onde a Viviane entra.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. Dados para copiar</h2>
+    <div class="row"><label>Empresa</label><input type="text" readonly value="V.S. NUNES CURSOS E TREINAMENTO LTDA"></div>
+    <div class="row"><label>Nome fantasia</label><input type="text" readonly value="CAT - CURSOS DE APRIMORAMENTO DO TRABALHADOR"></div>
+    <div class="row"><label>CNPJ</label><input type="text" readonly value="07.238.084/0001-45"></div>
+    <div class="row"><label>NIRE</label><input type="text" readonly value="15201933236"></div>
+    <div class="row"><label>Endereço</label><input type="text" readonly value="Av. Félix Clemente Malcher, nº 20, Quadra 37, Lote 20, Pioneiro, Barcarena/PA, CEP 68.447-000"></div>
+    <div class="row"><label>Inscrição municipal</label><input type="text" readonly value="805235"></div>
+    <div class="row"><label>Inscrição estadual</label><input type="text" readonly value="15.248.875-0"></div>
+    <div class="row"><label>Evento</label><input type="text" readonly value="Alteração de objeto social e de atividade econômica"></div>
+    <div class="row"><label>CNAE a acrescentar</label><input type="text" readonly value="8599-6/01 - Formação de condutores"></div>
+    <div class="row"><label>CNAE principal</label><input type="text" readonly value="8599-6/04 - Treinamento em desenvolvimento profissional e gerencial"></div>
+    <div class="row"><label>CNAEs secundários</label><input type="text" readonly value="8211-3/00; 8219-9/99; 8299-7/99; 8541-4/00; 8550-3/02; 8599-6/99; 8599-6/01"></div>
+    <div class="row"><label>Porte / regime</label><input type="text" readonly value="EPP / Simples Nacional"></div>
+    <div class="row"><label>Arquivo a anexar</label><input type="text" readonly value="ALTERACAO_CONTRATUAL_V.S._NUNES_para_JUCEPA.pdf"></div>
+  </div>
+
+  <div class="card">
+    <h2>3. Roteiro (me mande um print de cada tela)</h2>
+    <ol>
+      <li>Entrar no portal pelo acesso que o contador ou a sócia usa.</li>
+      <li>Pedir a <strong>consulta de viabilidade</strong> do novo CNAE para o endereço, se o sistema exigir.</li>
+      <li>Escolher o tipo de ato: <strong>alteração</strong> (objeto social e atividade econômica).</li>
+      <li>Preencher os dados da seção 2.</li>
+      <li>Anexar a alteração contratual <strong>assinada eletronicamente</strong> pela Viviane.</li>
+      <li>Conferir o resumo, pagar a guia e protocolar. Guardar o número do protocolo.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>4. Antes de protocolar</h2>
+    <ol>
+      <li>O uso do solo, a DAIL, o CLCB e a Vigilância declaram só 8599-6/04. A Prefeitura pode exigir atualização para a nova atividade.</li>
+      <li>A DAIL 139/2026 depende do certificado de licenciamento ambiental em até 60 dias úteis.</li>
+      <li>O contador confirma se o 8599-6/01 é permitido no Simples Nacional.</li>
+      <li>Prazo do pedido ao DETRAN: 19/12/2026.</li>
+    </ol>
+  </div>
+</main>
+</body>
+</html>
