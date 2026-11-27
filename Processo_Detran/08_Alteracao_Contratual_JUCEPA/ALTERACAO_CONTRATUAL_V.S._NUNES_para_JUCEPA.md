@@ -3,7 +3,7 @@
 **V.S. NUNES CURSOS E TREINAMENTO LTDA**
 CNPJ 07.238.084/0001-45 – NIRE 15201933236
 
-**VIVIANE SOUZA NUNES**, brasileira, solteira, nascida em 04/02/1982, empresária, portadora do RG nº 3411062 SSP-PA e do CPF nº 722.853.972-91, residente e domiciliada no Ramal Mojuquara, nº 100 B, Novo Horizonte, Barcarena/PA, CEP 68.447-000, única sócia da sociedade limitada unipessoal **V.S. NUNES CURSOS E TREINAMENTO LTDA**, com sede na Avenida Félix Clemente Malcher, nº 20, Quadra 37, Lote 20, Pioneiro, Barcarena/PA, CEP 68.447-000, inscrita no CNPJ sob o nº 07.238.084/0001-45, com ato constitutivo de transformação arquivado na Junta Comercial do Estado do Pará sob o NIRE 15201933236, em 19/12/2022, resolve alterar o ato constitutivo da sociedade, mediante as cláusulas seguintes:
+**VIVIANE SOUZA NUNES**, brasileira, solteira, nascida em 04/02/1982, empresária, portadora do RG nº 3411062 SSP-PA e do CPF nº 722.853.972-91, residente e domiciliada no Ramal Mojuquara, nº 100 B, Novo Horizonte, Barcarena/PA, CEP 68.447-000, única sócia da sociedade limitada unipessoal **V.S. NUNES CURSOS E TREINAMENTO LTDA**, com sede na Avenida Félix Clemente Malcher, nº 20, Quadra 37, Lote 20, Pioneiro, Barcarena/PA, CEP 67.404-530, inscrita no CNPJ sob o nº 07.238.084/0001-45, com ato constitutivo de transformação arquivado na Junta Comercial do Estado do Pará sob o NIRE 15201933236, em 19/12/2022, resolve alterar o ato constitutivo da sociedade, mediante as cláusulas seguintes:
 
 **CLÁUSULA PRIMEIRA – DO OBJETO SOCIAL.** A Cláusula Terceira do ato constitutivo passa a vigorar com a seguinte redação:
 
@@ -28,7 +28,7 @@ CNPJ 07.238.084/0001-45 – NIRE 15201933236
 
 **CLÁUSULA PRIMEIRA – NOME EMPRESARIAL.** A sociedade limitada unipessoal gira sob o nome empresarial de V.S. NUNES CURSOS E TREINAMENTO LTDA e nome fantasia CAT – CURSOS DE APRIMORAMENTO DO TRABALHADOR.
 
-**CLÁUSULA SEGUNDA – SEDE E FILIAIS.** A sociedade tem sede na Avenida Félix Clemente Malcher, nº 20, Quadra 37, Lote 20, Pioneiro, Barcarena/PA, CEP 68.447-000. Poderá, a qualquer tempo, abrir ou fechar filiais ou outra dependência, no país ou no exterior, mediante alteração contratual assinada pela sócia.
+**CLÁUSULA SEGUNDA – SEDE E FILIAIS.** A sociedade tem sede na Avenida Félix Clemente Malcher, nº 20, Quadra 37, Lote 20, Pioneiro, Barcarena/PA, CEP 67.404-530. Poderá, a qualquer tempo, abrir ou fechar filiais ou outra dependência, no país ou no exterior, mediante alteração contratual assinada pela sócia.
 
 **CLÁUSULA TERCEIRA – OBJETO SOCIAL.** Conforme a redação dada pela Cláusula Primeira desta alteração.
 
