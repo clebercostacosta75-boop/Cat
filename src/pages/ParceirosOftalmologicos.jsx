@@ -86,13 +86,23 @@ export default function ParceirosOftalmologicosPage() {
                 <div className="grid md:grid-cols-3 gap-4">
                   {[["nome","Nome *"],["cnpj","CNPJ"],["responsavel","Responsável"],
                     ["telefone","Telefone"],["email","E-mail"],["cidade","Cidade"],
-                    ["medico_oftalmologista","Médico oftalmologista"],["crm","CRM"]].map(([k, l]) => (
+                    ["medico_oftalmologista","Profissional responsável"],["crm","Registro (CRM / CROO)"]].map(([k, l]) => (
                     <div key={k} className="space-y-2">
                       <Label>{l}</Label>
                       <Input value={form[k] || ""} required={k === "nome"}
                         onChange={(e) => set(k, e.target.value)} />
                     </div>
                   ))}
+                </div>
+
+                <div className="space-y-2">
+                  <Label>Tipo de profissional</Label>
+                  <select className="border rounded-md h-9 px-2 w-full md:w-64" value={form.profissional_tipo || ""}
+                    onChange={(e) => set("profissional_tipo", e.target.value)}>
+                    <option value="">Selecione</option>
+                    <option>Médico oftalmologista</option>
+                    <option>Optometrista</option>
+                  </select>
                 </div>
 
                 <div className="grid md:grid-cols-3 gap-4">
@@ -145,7 +155,7 @@ export default function ParceirosOftalmologicosPage() {
               <CardHeader className="flex flex-row justify-between items-start">
                 <div>
                   <CardTitle>{p.nome}</CardTitle>
-                  <p className="text-sm text-stone-500">{p.cidade} {p.medico_oftalmologista && `• Dr(a). ${p.medico_oftalmologista}`}</p>
+                  <p className="text-sm text-stone-500">{p.cidade} {p.medico_oftalmologista && `• ${p.profissional_tipo || ""} ${p.medico_oftalmologista}${p.crm ? " (" + p.crm + ")" : ""}`}</p>
                 </div>
                 <Badge variant={p.ativo ? "default" : "secondary"}>{p.ativo ? "Ativo" : "Inativo"}</Badge>
               </CardHeader>
