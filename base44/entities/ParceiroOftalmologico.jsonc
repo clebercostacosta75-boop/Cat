@@ -1,0 +1,31 @@
+{
+  "name": "ParceiroOftalmologico",
+  "type": "object",
+  "properties": {
+    "nome": { "type": "string", "description": "Nome da clínica/ótica parceira" },
+    "cnpj": { "type": "string" },
+    "responsavel": { "type": "string" },
+    "telefone": { "type": "string" },
+    "email": { "type": "string" },
+    "cidade": { "type": "string" },
+    "medico_oftalmologista": { "type": "string", "description": "Médico oftalmologista responsável pelo atendimento" },
+    "crm": { "type": "string" },
+    "diaria_valor": { "type": "number", "description": "Valor da diária de atendimento in loco (R$)" },
+    "diaria_pessoas_incluidas": { "type": "number", "default": 25, "description": "Pessoas atendidas na diária" },
+    "diaria_capacidade_maxima": { "type": "number", "default": 30, "description": "Máximo de pessoas por diária" },
+    "pacotes": {
+      "type": "array",
+      "description": "Pacotes de óculos (armação + lentes)",
+      "items": {
+        "type": "object",
+        "properties": {
+          "descricao": { "type": "string" },
+          "valor": { "type": "number" }
+        }
+      }
+    },
+    "ativo": { "type": "boolean", "default": true },
+    "observacoes": { "type": "string" }
+  },
+  "required": ["nome"]
+}
