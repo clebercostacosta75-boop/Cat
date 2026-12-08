@@ -68,3 +68,31 @@ Sugestão: começar por uma **proposta comercial/simulador** (página nova, sem 
 - Preço por usuário em LMS e conteúdo corporativo: [Hackceleration](https://hackceleration.com/pt/labs/melhor/plataforma-lms-corporativa), [Edutin](https://edutin.com/br/capacitacion-para-equipos)
 - EAD em NRs: [Engehall](https://engehall.com.br/nr-treinamento-online-ou-presencial/), [NR-10 EAD](https://www.osetoreletrico.com.br/?p=169107), [NR-1 atualizada](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2025-i.pdf)
 - Trânsito: [Resolução Contran 1.020/2025](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf), [FAEP/Senat](https://cnabrasil.org.br/noticias/sistema-faep-segue-autorizado-a-ministrar-cursos-de-transportes-especializados)
+
+---
+
+## 8. Oferta definida pela CAT: plataforma + cursos normativos (NR)
+| Item | Valor |
+|---|---|
+| Uso da plataforma com os cursos normativos | **R$ 249,99/mês** |
+| Cada curso normativo concluído/matriculado | **R$ 29,99** |
+| Certificação | **Não inclusa** (cobrada à parte ou emitida por parceiro) |
+
+**Atenção ao "sem certificações":** na prática, o treinamento de NR só vale perante a fiscalização com certificado válido (conteúdo mínimo, carga horária, instrutor/responsável). Sem certificado, a empresa não comprova o treinamento. Definir antes de vender: (a) certificado como item pago à parte (ex.: R$ X por emissão), (b) emitido pela própria empresa/SST, ou (c) emitido por parceiro habilitado. Isso precisa constar na proposta para evitar reclamação.
+
+### Simulações (cliente paga por curso, não por vida)
+| Perfil | Cursos/ano | Conta anual | Equivale a |
+|---|---|---|---|
+| Empresa pequena: 20 colab. × 2 cursos | 40 | 12 × 249,99 + 40 × 29,99 = **R$ 4.199** | ~R$ 210/colab./ano |
+| Média: 100 colab. × 3 cursos | 300 | 2.999,88 + 8.997 = **R$ 11.997** | ~R$ 120/colab./ano |
+| Grande: 500 colab. × 3 cursos | 1.500 | 2.999,88 + 44.985 = **R$ 47.985** | ~R$ 96/colab./ano |
+
+Para a empresa pequena, a mensalidade pesa mais que os cursos (71% da conta); para a grande, o valor por curso domina. R$ 29,99 por curso é preço baixo; só fecha margem se o custo por curso (conteúdo licenciado, tutoria, hospedagem de vídeo) ficar bem abaixo disso, e **custo da Forma/fornecedor ainda não foi levantado**.
+
+### Como isso convive com os outros planos
+- **Por colaborador (seção 2):** previsibilidade para a empresa, uso ilimitado dentro do uso justo.
+- **Mensalidade + curso (esta seção):** entrada mais barata e sem fidelidade; melhor para quem treina pouco.
+Sugestão: oferecer os dois e deixar a empresa escolher. Uma empresa com mais de ~3 cursos/colab./ano tende a preferir o plano por vida.
+
+### Restrições
+As mesmas da seção 4: NR-35 e NR-10 podem exigir parte/todo presencial; conferir cada NR antes de listar como EAD no catálogo de R$ 29,99.
