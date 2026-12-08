@@ -12,6 +12,8 @@ Qualquer autoescola (CFC) do Pará adere e paga à CAT:
 | Repasse por certificação — de 31 a 50 no mês | **R$ 165,00** |
 | Repasse por certificação — de 51 a 100 no mês | **R$ 150,00** |
 
+**Contrato mínimo de 6 meses** de uso da plataforma (mensalidade paga todo mês): compromisso mínimo de **R$ 299,94** por autoescola.
+
 **Incluso:** acesso dos alunos à plataforma, monitoramento do aluno na plataforma e **registro do certificado junto ao Detran-PA**.
 **Faixas escalonadas (recomendado):** cada faixa vale só para as certificações dentro dela. Ex.: 40 certificações = 30×175 + 10×165 = R$ 6.900. Se a faixa valesse para o total, quem passa de 30 para 31 pagaria menos no total (efeito degrau). **A definir:** contagem mensal e preço acima de 100.
 
@@ -38,6 +40,12 @@ O curso na plataforma **não basta** para a especialização aparecer na CNH. Pa
 - **Quando cobrar o repasse:** recomendo na etapa 3 (registro), não na aprovação, porque a CAT já incorreu no custo e a aprovação não depende dela. Alternativa mais fácil de vender: cobrar no registro, sem reembolso em caso de reprovação.
 - **Acompanhamento no sistema:** status por aluno (cursando, concluído, registrado no Detran, prova solicitada/agendada, aprovado, reprovado, na CNH). Ajuda a autoescola e reduz suporte.
 - **Tipos de curso:** a lista dita (MOPP, cargas indivisíveis, emergência, passageiros) deve ser conferida contra a homologação da CAT. Possivelmente também escolar; confirmar.
+
+## 2.2 Contrato mínimo de 6 meses
+- **Valor mínimo garantido:** 6 × R$ 49,99 = R$ 299,94 por autoescola, mesmo que ela não emita nenhuma certificação. No cenário base (60 autoescolas) são ~R$ 18 mil de receita mínima contratada; é pouco, então o contrato serve mais para **evitar entrada e saída** de quem só "testa" a plataforma do que para gerar receita.
+- **Cláusulas sugeridas:** multa por rescisão antes de 6 meses equivalente às mensalidades restantes; renovação automática por prazo indeterminado após os 6 meses, com aviso prévio de 30 dias; reajuste anual; bloqueio por inadimplência sem suspender o prazo; certificados já pagos permanecem válidos.
+- **Dúvida a decidir:** as faixas de repasse não têm mínimo; só a mensalidade tem. Se quiser mais proteção, pode exigir um volume mínimo de certificações (ex.: 3/mês) ou compra de um pacote pré-pago inicial.
+- Revisão por advogado (Código de Defesa do Consumidor não se aplica entre empresas, mas cláusula de multa deve ser proporcional).
 
 ## 3. Como garantir o repasse (ponto crítico)
 O risco principal do modelo é a autoescola emitir e não repassar. Controles recomendados:
