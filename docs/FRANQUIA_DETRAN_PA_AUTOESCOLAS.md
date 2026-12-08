@@ -1,6 +1,6 @@
 # Franquia simplificada CAT — Cursos especializados Detran-PA (autoescolas do Pará)
 
-> Versão 2 (substitui a anterior com polos regionais). Preços da CAT: **R$ 245/mês** e **R$ 180 por certificação**. O restante (nº de autoescolas, volume, custos, preço de revenda) é ESTIMATIVA a validar. Documento aditivo, sem alterar código.
+> Versão 3. Preços da CAT: **R$ 49,99/mês** de plataforma e repasse por certificação de **R$ 175 / 165 / 150** conforme a faixa mensal. O restante (nº de autoescolas, volume, custos, preço de revenda) é ESTIMATIVA a validar. Documento aditivo, sem alterar código.
 
 ## 1. Modelo (versão 3)
 Qualquer autoescola (CFC) do Pará adere e paga à CAT:
