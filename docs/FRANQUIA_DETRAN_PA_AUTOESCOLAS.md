@@ -1,35 +1,35 @@
 # Franquia simplificada CAT — Cursos especializados Detran-PA (autoescolas do Pará)
 
-> Versão 2 (substitui a anterior com polos regionais). Preços da CAT: **R$ 499/mês** e **R$ 180 por certificação**. O restante (nº de autoescolas, volume, custos, preço de revenda) é ESTIMATIVA a validar. Documento aditivo, sem alterar código.
+> Versão 2 (substitui a anterior com polos regionais). Preços da CAT: **R$ 245/mês** e **R$ 180 por certificação**. O restante (nº de autoescolas, volume, custos, preço de revenda) é ESTIMATIVA a validar. Documento aditivo, sem alterar código.
 
 ## 1. Modelo
 Sem polos e sem taxa de adesão alta: **qualquer autoescola (CFC) do Pará** adere e paga à CAT apenas duas coisas.
 
 | Item | Quem paga | Valor |
 |---|---|---|
-| Uso da plataforma (manutenção) | Autoescola | **R$ 499,00/mês** |
+| Uso da plataforma (manutenção) | Autoescola | **R$ 245,00/mês** |
 | Repasse por certificação Detran emitida | Autoescola | **R$ 180,00 por certificação** |
 
 A autoescola vende o curso ao aluno/condutor pelo preço que quiser e **fica com a diferença**. A CAT fornece plataforma, conteúdo, emissão e controle.
 
-Exemplo para a autoescola (revenda hipotética de R$ 350, a validar no mercado): 10 certificações/mês = 3.500 − 1.800 repasse − 499 plataforma = **R$ 1.201/mês de margem**. Ponto de equilíbrio da plataforma: ~3 certificações/mês.
+Exemplo para a autoescola (revenda hipotética de R$ 350, a validar no mercado): 10 certificações/mês = 3.500 − 1.800 repasse − 245 plataforma = **R$ 1.455/mês de margem**. Ponto de equilíbrio da plataforma: 2 certificações/mês.
 
 ## 2. Receita da CAT (cenários ilustrativos)
-Receita por autoescola/mês = 499 + (nº certificações × 180).
+Receita por autoescola/mês = 245 + (nº certificações × 180).
 
 | Autoescolas ativas | 5 certif./mês cada | 10 certif./mês cada |
 |---|---|---|
-| 50 | R$ 69.950 | R$ 114.950 |
-| 100 | R$ 139.900 | R$ 229.900 |
-| 200 | R$ 279.800 | R$ 459.800 |
+| 50 | R$ 57.250 | R$ 102.250 |
+| 100 | R$ 114.500 | R$ 204.500 |
+| 200 | R$ 229.000 | R$ 409.000 |
 
-Parte fixa (mensalidades) com 100 autoescolas: R$ 49.900/mês, que cobre a manutenção independentemente do volume. Descontar impostos, taxa de pagamento, suporte e custos de conteúdo/hospedagem (não levantados).
+Parte fixa (mensalidades) com 100 autoescolas: R$ 24.500/mês, que cobre a manutenção independentemente do volume. Descontar impostos, taxa de pagamento, suporte e custos de conteúdo/hospedagem (não levantados).
 O nº real de autoescolas no PA **não foi confirmado** (pedir lista ao Detran-PA ou ao sindicato do setor).
 
 ## 3. Como garantir o repasse (ponto crítico)
 O risco principal do modelo é a autoescola emitir e não repassar. Controles recomendados:
 1. **Certificado só é liberado após o pagamento** dos R$ 180 (Pix/boleto gerado na hora) ou por **crédito pré-pago** (pacotes: 10, 25, 50 certificações, com desconto opcional).
-2. Mensalidade R$ 499 adiantada, recorrente; bloqueio da plataforma com 5–10 dias de atraso.
+2. Adesão (uso da plataforma) de R$ 245 adiantada, recorrente; bloqueio da plataforma com 5–10 dias de atraso.
 3. Relatório mensal de emissões por autoescola, conciliado com os pagamentos.
 4. Contrato de adesão com cláusula de multa, auditoria e rescisão.
 
@@ -43,7 +43,7 @@ O risco principal do modelo é a autoescola emitir e não repassar. Controles re
 | Mudança | Risco | Como evitar quebra |
 |---|---|---|
 | Cadastro da autoescola como cliente | Baixo | Reusar `Company`/`Client` |
-| Mensalidade R$ 499 recorrente | Baixo/Médio | Lançamento próprio em `LancamentoFinanceiro`; não alterar BMM |
+| Adesão R$ 245 recorrente | Baixo/Médio | Lançamento próprio em `LancamentoFinanceiro`; não alterar BMM |
 | Cobrança por certificação antes de emitir | **Médio**: toca o fluxo de emissão (`validarEmissao`, `certControl`) | Nova checagem opcional só para contas "autoescola"; demais fluxos intactos |
 | Crédito pré-pago de certificações | Médio | Entidade nova (saldo/extrato), separada das atuais |
 | Autoescola enxergar só seus alunos | Médio (permissões) | Perfil de acesso novo com filtro por empresa, usando `PermissionsContext` sem alterar os perfis existentes |
