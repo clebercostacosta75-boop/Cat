@@ -2,34 +2,28 @@
 
 > Versão 2 (substitui a anterior com polos regionais). Preços da CAT: **R$ 245/mês** e **R$ 180 por certificação**. O restante (nº de autoescolas, volume, custos, preço de revenda) é ESTIMATIVA a validar. Documento aditivo, sem alterar código.
 
-## 1. Modelo
-Sem polos e sem taxa de adesão alta: **qualquer autoescola (CFC) do Pará** adere e paga à CAT apenas duas coisas.
+## 1. Modelo (versão 3)
+Qualquer autoescola (CFC) do Pará adere e paga à CAT:
 
-| Item | Quem paga | Valor |
-|---|---|---|
-| Uso da plataforma (manutenção) | Autoescola | **R$ 245,00/mês** |
-| Repasse por certificação Detran emitida | Autoescola | **R$ 180,00 por certificação** |
+| Item | Valor |
+|---|---|
+| Mensalidade de acesso à plataforma | **R$ 49,99/mês** |
+| Repasse por certificação — de 1 a 30 no mês | **R$ 175,00** |
+| Repasse por certificação — de 31 a 50 no mês | **R$ 165,00** |
+| Repasse por certificação — de 51 a 100 no mês | **R$ 150,00** |
 
-A autoescola vende o curso ao aluno/condutor pelo preço que quiser e **fica com a diferença**. A CAT fornece plataforma, conteúdo, emissão e controle.
+**Incluso:** acesso dos alunos à plataforma, monitoramento do aluno na plataforma e **registro do certificado junto ao Detran-PA**.
+**Faixas escalonadas (recomendado):** cada faixa vale só para as certificações dentro dela. Ex.: 40 certificações = 30×175 + 10×165 = R$ 6.900. Se a faixa valesse para o total, quem passa de 30 para 31 pagaria menos no total (efeito degrau). **A definir:** contagem mensal e preço acima de 100.
 
-Exemplo para a autoescola (revenda hipotética de R$ 350, a validar no mercado): 10 certificações/mês = 3.500 − 1.800 repasse − 245 plataforma = **R$ 1.455/mês de margem**. Ponto de equilíbrio da plataforma: 2 certificações/mês.
+Exemplo para a autoescola (revenda hipotética de R$ 350, a validar): 10 certificações/mês = 3.500 − 1.750 − 49,99 = **R$ 1.700/mês**. A mensalidade se paga com 1 certificação.
 
-## 2. Receita da CAT (cenários ilustrativos)
-Receita por autoescola/mês = 245 + (nº certificações × 180).
-
-| Autoescolas ativas | 5 certif./mês cada | 10 certif./mês cada |
-|---|---|---|
-| 50 | R$ 57.250 | R$ 102.250 |
-| 100 | R$ 114.500 | R$ 204.500 |
-| 200 | R$ 229.000 | R$ 409.000 |
-
-Parte fixa (mensalidades) com 100 autoescolas: R$ 24.500/mês, que cobre a manutenção independentemente do volume. Descontar impostos, taxa de pagamento, suporte e custos de conteúdo/hospedagem (não levantados).
-O nº real de autoescolas no PA **não foi confirmado** (pedir lista ao Detran-PA ou ao sindicato do setor).
+## 2. Receita da CAT
+Ver `PLANILHA_PRECIFICACAO_AUTOESCOLAS_PA.xlsx` (premissas editáveis). Cenário base (60 autoescolas, 10 certificações cada): receita ~R$ 108 mil/mês, resultado ~R$ 64 mil/mês com custos estimados. **A mensalidade quase não gera receita (R$ 3 mil/mês no base); o negócio é o repasse por certificação.** A CAT precisa cobrir monitoramento e registro no Detran com o que sobra.
 
 ## 3. Como garantir o repasse (ponto crítico)
 O risco principal do modelo é a autoescola emitir e não repassar. Controles recomendados:
 1. **Certificado só é liberado após o pagamento** dos R$ 180 (Pix/boleto gerado na hora) ou por **crédito pré-pago** (pacotes: 10, 25, 50 certificações, com desconto opcional).
-2. Adesão (uso da plataforma) de R$ 245 adiantada, recorrente; bloqueio da plataforma com 5–10 dias de atraso.
+2. Mensalidade de R$ 49,99 adiantada, recorrente; bloqueio da plataforma com 5–10 dias de atraso.
 3. Relatório mensal de emissões por autoescola, conciliado com os pagamentos.
 4. Contrato de adesão com cláusula de multa, auditoria e rescisão.
 
@@ -43,7 +37,7 @@ O risco principal do modelo é a autoescola emitir e não repassar. Controles re
 | Mudança | Risco | Como evitar quebra |
 |---|---|---|
 | Cadastro da autoescola como cliente | Baixo | Reusar `Company`/`Client` |
-| Adesão R$ 245 recorrente | Baixo/Médio | Lançamento próprio em `LancamentoFinanceiro`; não alterar BMM |
+| Mensalidade R$ 49,99 recorrente | Baixo/Médio | Lançamento próprio em `LancamentoFinanceiro`; não alterar BMM |
 | Cobrança por certificação antes de emitir | **Médio**: toca o fluxo de emissão (`validarEmissao`, `certControl`) | Nova checagem opcional só para contas "autoescola"; demais fluxos intactos |
 | Crédito pré-pago de certificações | Médio | Entidade nova (saldo/extrato), separada das atuais |
 | Autoescola enxergar só seus alunos | Médio (permissões) | Perfil de acesso novo com filtro por empresa, usando `PermissionsContext` sem alterar os perfis existentes |
